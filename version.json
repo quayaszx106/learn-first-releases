@@ -1,5 +1,5 @@
 {
- "versionCode": 49,
+ "versionCode": 50,
  "versionName": "0.2.0",
  "apkUrl": "",
  "parts": [
@@ -10,5 +10,5 @@
   "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part04",
   "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part05"
  ],
- "notes": "财经童话支持后台每日新故事：打开栏目自动拉取合并，新概念变成新卡片（首批：信用卡、工资）"
+ "notes": "修复朗读误报「没有中文语音」：声明 TTS 服务可见性，能找到装了中文语音包的引擎；再加语音列表兜底"
 }
