@@ -1,5 +1,5 @@
 {
- "versionCode": 50,
+ "versionCode": 51,
  "versionName": "0.2.0",
  "apkUrl": "",
  "parts": [
@@ -10,5 +10,5 @@
   "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part04",
   "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part05"
  ],
- "notes": "修复朗读误报「没有中文语音」：声明 TTS 服务可见性，能找到装了中文语音包的引擎；再加语音列表兜底"
+ "notes": "朗读默认优先童声：自动挑手机自带童声发音人（如讯飞楠楠）；家长中心加「朗读声音」开关和去系统设置选发音人入口"
 }
