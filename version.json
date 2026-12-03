@@ -1,5 +1,5 @@
 {
- "versionCode": 52,
+ "versionCode": 54,
  "versionName": "0.2.0",
  "apkUrl": "",
  "parts": [
@@ -10,5 +10,5 @@
   "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part04",
   "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part05"
  ],
- "notes": "AI 改走服务器调用：Key 存在服务器上，家长不用在 App 里填；家长中心加测试 AI 连接"
+ "notes": "家长中心去掉 AI 服务整块（说明、标题、测试按钮），界面更干净"
 }
