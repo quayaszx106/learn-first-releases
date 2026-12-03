@@ -1,5 +1,5 @@
 {
- "versionCode": 51,
+ "versionCode": 52,
  "versionName": "0.2.0",
  "apkUrl": "",
  "parts": [
@@ -10,5 +10,5 @@
   "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part04",
   "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part05"
  ],
- "notes": "朗读默认优先童声：自动挑手机自带童声发音人（如讯飞楠楠）；家长中心加「朗读声音」开关和去系统设置选发音人入口"
+ "notes": "AI 改走服务器调用：Key 存在服务器上，家长不用在 App 里填；家长中心加测试 AI 连接"
 }
