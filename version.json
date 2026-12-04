@@ -1,5 +1,5 @@
 {
- "versionCode": 54,
+ "versionCode": 55,
  "versionName": "0.2.0",
  "apkUrl": "",
  "parts": [
@@ -10,5 +10,5 @@
   "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part04",
   "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part05"
  ],
- "notes": "家长中心去掉 AI 服务整块（说明、标题、测试按钮），界面更干净"
+ "notes": "界面多语言：中/英/法/西班牙/葡萄牙/阿拉伯/俄语，按设备语言自动切换，无对应语言默认英语"
 }
