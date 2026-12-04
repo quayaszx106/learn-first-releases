@@ -1,14 +1,1 @@
-{
- "versionCode": 55,
- "versionName": "0.2.0",
- "apkUrl": "",
- "parts": [
-  "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part00",
-  "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part01",
-  "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part02",
-  "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part03",
-  "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part04",
-  "https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part05"
- ],
- "notes": "界面多语言：中/英/法/西班牙/葡萄牙/阿拉伯/俄语，按设备语言自动切换，无对应语言默认英语"
-}
+{"apkUrl":"","notes":"新增柠檬水摊小游戏：在 AI 辅导页，定价、做杯数、雇帮手，看天气卖柠檬水赚钱，学成本和利润","parts":["https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part00","https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part01","https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part02","https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part03","https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part04","https://raw.githubusercontent.com/quayaszx106/learn-first-releases/main/app-release.apk.part05"],"versionCode":64,"versionName":"0.2.0"}
